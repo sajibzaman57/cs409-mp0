@@ -1,1 +1,52 @@
 /* Your CSS here. */
+img {
+    width: 150px;
+    height: 150px;
+}
+
+#card {
+    background-color: grey;
+    width: 1000px;
+    margin: 0 auto;
+    padding: 30px 15px 15px 15px;
+}
+
+.row {
+    width: 1000px;
+}
+
+.row>* {
+    margin: 0 auto;
+    display: block;
+}
+
+.personal-info>* {
+    display: block;
+    /* width: 500px; */
+    text-align: center;
+    color: whitesmoke;
+    margin: 10px auto 10px auto;
+}
+
+.personal-info>a {
+    color: blue;
+}
+
+.personal-info>a:visited {
+    color: purple;
+}
+
+.row.biography {
+    margin-bottom: 10px;
+}
+
+.row.biography>p {
+    text-align: center;
+    margin: auto 5px 10px 5px;
+    color: whitesmoke;
+}
+
+#email {
+    font-style: italic;
+    font-size: larger;
+}
